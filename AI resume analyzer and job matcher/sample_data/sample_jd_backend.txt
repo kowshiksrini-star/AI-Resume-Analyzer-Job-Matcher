@@ -1,0 +1,8 @@
+We are looking for a Senior Backend Engineer to join our core API team.
+Requirements:
+- Strong programming skills in Python and SQL.
+- Extensive experience building REST APIs using FastAPI, Django, or Flask.
+- Knowledge of relational databases like PostgreSQL or MySQL.
+- Experience containerizing services with Docker and deploying to AWS cloud networks.
+- Familiarity with CI/CD, Git, unit testing, and agile scrum practices.
+- Excellent system design and microservices architecture skills.

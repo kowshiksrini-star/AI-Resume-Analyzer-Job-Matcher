@@ -1,0 +1,7 @@
+We are hiring a Data Scientist to help us build intelligent predictive models.
+Requirements:
+- Deep experience in Python programming and SQL data aggregation.
+- Practical experience with Machine Learning libraries: Scikit-Learn, TensorFlow, or PyTorch.
+- Skilled in using Pandas, NumPy, and Spark for big data pipelines.
+- Proficient in building interactive charts and reports using Plotly, Tableau, or PowerBI.
+- Knowledge of cloud data infrastructure (AWS) and workflow schedules (Airflow).

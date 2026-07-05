@@ -1,0 +1,7 @@
+We are seeking a creative Frontend Engineer to build beautiful and responsive web applications.
+Requirements:
+- Proficiency in JavaScript, TypeScript, HTML, and CSS.
+- Extensive experience with React and Next.js framework ecosystems.
+- Ability to create responsive, stunning layouts using Tailwind CSS or Bootstrap.
+- Experience integrating REST APIs and GraphQL queries.
+- Version control skills using Git and automated npm packaging workflows.
